@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="hFz2NbYIu2Ef5qcd7hk6f5LtCVxaAbpx4zYFXIgf">
+    <title>Lacak Pesanan — PT Borneo Island</title>
+    <meta name="description" content="PT Borneo Island memasok 3 lini bahan baku alami Grade A bebas bahan kimia tambahan: Bubuk Cangkang Kerang, Bonggol Jagung Kering (bahan baku bubuk, briket &amp; cat litter), dan Bubuk Daun Pisang Kering.">
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png?v=2">
+    <link rel="icon" href="./favicon.ico?v=2" sizes="any">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="preload" as="style" href="./build/assets/app-tcQpIcfr.css" /><link rel="modulepreload" as="script" href="./build/assets/app-DYsWsgYa.js" /><link rel="stylesheet" href="./build/assets/app-tcQpIcfr.css" /><script type="module" src="./build/assets/app-DYsWsgYa.js"></script>        <script src="./static-runtime.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+<body class="bg-[#F7F5EE] text-[#1A2E21] antialiased selection:bg-[#1A3524] selection:text-[#F7F5EE]">
+    
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+    
+    <header id="siteNav" class="site-nav-wrap">
+        <div class="site-nav-inner px-3.5 sm:px-6 py-2 sm:py-3 flex items-center justify-between gap-2.5 sm:gap-4">
+            
+            <a href="./index.html" class="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0">
+                <img
+                    src="./images/brand/logo-pt.svg"
+                    alt="Logo PT Borneo Island"
+                    width="44"
+                    height="44"
+                    class="w-9 h-9 sm:w-11 sm:h-11 rounded-full shadow-sm transition-transform duration-300 group-hover:scale-105 shrink-0"
+                >
+                <div class="leading-tight min-w-0">
+                    <span class="block font-display font-semibold text-[15px] sm:text-lg text-[#1A3524] tracking-tight truncate">PT Borneo Island</span>
+                    <span class="block text-[9px] sm:text-[11px] font-semibold uppercase tracking-[0.12em] sm:tracking-[0.14em] text-[#5B6B60] truncate max-w-[145px] sm:max-w-none">Natural Raw Materials</span>
+                </div>
+            </a>
+
+            
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-[#1A3524]" aria-label="Navigasi utama">
+                <a href="./index.html" class="nav-link ">Beranda</a>
+
+                
+                <div class="relative group">
+                    <a href="./katalog.html" class="nav-link inline-flex items-center gap-1.5 py-1 is-active">
+                        <span>Produk</span>
+                        <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="m19 9-7 7-7-7"/></svg>
+                    </a>
+                    <div class="invisible opacity-0 translate-y-2 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200 absolute left-0 top-full pt-3 w-72 z-50">
+                        <div class="bg-[#F7F5EE] rounded-2xl border border-[#E0D8C8] shadow-xl p-2">
+                            <a href="./katalog.html" class="flex items-center justify-between px-3.5 py-2.5 rounded-xl hover:bg-[#ECE5D8] transition">
+                                <div>
+                                    <div class="text-sm font-bold text-[#1A3524]">Semua Produk</div>
+                                    <div class="text-xs text-[#5B6B60]">Bandingkan varian & hitung dosis</div>
+                                </div>
+                                <span class="text-xs font-bold text-[#1A3524]">→</span>
+                            </a>
+                            <a href="./lacak.html" class="flex items-center justify-between px-3.5 py-2 rounded-xl hover:bg-[#ECE5D8] transition mt-0.5">
+                                <div>
+                                    <div class="text-sm font-bold text-[#1A3524]">📍 Lacak Pesanan</div>
+                                    <div class="text-[11px] text-[#5B6B60]">Cek posisi pengiriman dengan kode</div>
+                                </div>
+                                <span class="text-xs font-bold text-[#9A7120]">→</span>
+                            </a>
+                            <div class="my-1.5 border-t border-[#E0D8C8]"></div>
+                                                            <a href="./produk-bubuk-cangkang-kerang.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-xl hover:bg-[#ECE5D8] transition">
+                                    <div class="min-w-0">
+                                        <div class="text-sm font-semibold text-[#1A3524] truncate">Bubuk Cangkang Kerang Alami</div>
+                                        <div class="text-[11px] text-[#5B6B60] truncate">100% Cangkang Kerang Alami · Kaya Kalsium Karbonat · Grade A</div>
+                                    </div>
+                                                                            <span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#1A3524]/10 text-[#1A3524]">Tersedia</span>
+                                                                    </a>
+                                                            <a href="./produk-bonggol-jagung-kering.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-xl hover:bg-[#ECE5D8] transition">
+                                    <div class="min-w-0">
+                                        <div class="text-sm font-semibold text-[#1A3524] truncate">Bonggol Jagung Kering Alami</div>
+                                        <div class="text-[11px] text-[#5B6B60] truncate">100% Bonggol Jagung Kering Pilihan · Siap Diolah Menjadi Bubuk, Briket &amp; Cat Litter</div>
+                                    </div>
+                                                                            <span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#1A3524]/10 text-[#1A3524]">Tersedia</span>
+                                                                    </a>
+                                                            <a href="./produk-bubuk-daun-pisang-kering.html" class="flex items-center justify-between gap-2 px-3.5 py-2 rounded-xl hover:bg-[#ECE5D8] transition">
+                                    <div class="min-w-0">
+                                        <div class="text-sm font-semibold text-[#1A3524] truncate">Bubuk Daun Pisang Kering</div>
+                                        <div class="text-[11px] text-[#5B6B60] truncate">100% Daun Pisang Kering Pilihan · Alami, Higienis &amp; Kaya Serat Organik</div>
+                                    </div>
+                                                                            <span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#1A3524]/10 text-[#1A3524]">Tersedia</span>
+                                                                    </a>
+                                                    </div>
+                    </div>
+                </div>
+
+                <a href="./ulasan.html" class="nav-link ">Ulasan</a>
+                <a href="./kontak.html" class="nav-link ">Kontak</a>
+            </nav>
+
+            
+                        <div class="hidden lg:flex items-center gap-3">
+                <form action="./katalog.html" method="GET" class="relative">
+                    <input
+                        type="search"
+                        name="q"
+                        value=""
+                        placeholder="Cari produk / varian..."
+                        class="w-44 xl:w-52 pl-9 pr-3.5 py-2 text-xs font-medium rounded-full bg-white/55 backdrop-blur-sm border border-white/70 text-[#1A3524] placeholder-[#5B6B60] focus:outline-none focus:border-[#1A3524] focus:bg-white/90 transition"
+                    >
+                    <svg class="w-4 h-4 text-[#5B6B60] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" d="m20 20-3.5-3.5"/></svg>
+                </form>
+                <a href="./produk-bubuk-cangkang-kerang.html#pesan-produk" class="btn-primary text-xs sm:text-sm !py-2.5 !px-5 shrink-0">
+                    <span>Pesan Sekarang</span>
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+            </div>
+
+            
+            <div class="flex lg:hidden items-center shrink-0">
+                <a href="./produk-bubuk-cangkang-kerang.html#pesan-produk" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-[#1A3524] text-[#F7F5EE] text-xs font-bold shadow-xs active:scale-95 transition">
+                    <span>Pesan</span>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    
+    <main id="siteMain" class="spa-main-transition">
+            
+    <section class="relative pt-24 pb-8 sm:pt-36 sm:pb-16 bg-[#1A3524] text-[#F7F5EE] overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none opacity-25">
+            <img src="./images/site/facility.jpg" alt="" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#13281B]/95 via-[#1A3524]/90 to-[#13281B]/85"></div>
+        </div>
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-5 sm:h-7 hero-fade-to-cream z-10" aria-hidden="true"></div>
+
+        <div class="relative z-20 max-w-5xl mx-auto px-4 sm:px-8 space-y-4 sm:space-y-5">
+            <div>
+                <a href="./katalog.html" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/12 hover:bg-white/20 border border-white/20 text-xs font-bold text-[#DFC89F] transition">
+                    <span aria-hidden="true">←</span>
+                    <span>Kembali ke Halaman Produk</span>
+                </a>
+            </div>
+
+            <div class="max-w-2xl space-y-1.5 sm:space-y-3">
+                <span class="inline-block text-[10px] sm:text-xs font-bold uppercase tracking-[0.16em] text-[#DFC89F]">Pelacakan Pengiriman Real-Map</span>
+                <h1 class="font-display text-2xl sm:text-5xl text-white leading-[1.1]">
+                    Lacak Posisi Pesanan Anda
+                </h1>
+                <p class="text-xs sm:text-base text-[#F7F5EE]/80 leading-relaxed">
+                    Masukkan kode pesanan (contoh <span class="font-mono font-semibold text-[#DFC89F]">ORD-202612-001</span>) untuk melihat status terbaru dan lokasi pengiriman langsung di peta.
+                </p>
+            </div>
+
+            
+            <form action="./lacak.html" method="GET" class="bg-[#F7F5EE] rounded-2xl sm:rounded-3xl p-2.5 sm:p-3.5 shadow-xl text-[#1A2E21]">
+                <div class="flex flex-col sm:flex-row gap-2 sm:gap-2.5">
+                    <div class="relative flex-1">
+                        <input
+                            type="text"
+                            name="kode"
+                            value=""
+                            required
+                            placeholder="Masukkan kode pesanan, misal: SMP-202612-002"
+                            class="w-full pl-10 pr-4 py-3 rounded-xl sm:rounded-2xl bg-white border border-[#E0D8C8] text-sm font-mono font-semibold uppercase tracking-wide text-[#1A3524] placeholder:normal-case placeholder:font-sans placeholder:tracking-normal placeholder:font-normal focus:outline-none focus:border-[#1A3524]"
+                        >
+                        <svg class="w-4.5 h-4.5 text-[#5B6B60] absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.686 7-11a7 7 0 1 0-14 0c0 5.314 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                    </div>
+                    <button type="submit" class="btn-primary !rounded-xl sm:!rounded-2xl text-xs sm:text-sm !px-6 !py-3 shrink-0 cursor-pointer">
+                        <span>Lacak Sekarang</span>
+                        <span>→</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    
+    <section class="py-8 sm:py-16 mood-atmosphere-home bg-organic-grain">
+        <div class="max-w-5xl mx-auto px-4 sm:px-8 space-y-5 sm:space-y-7">
+                            
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-5">
+                    <div class="bg-white rounded-2xl sm:rounded-3xl border border-[#E0D8C8] p-4 sm:p-6 space-y-1.5">
+                        <span class="w-9 h-9 rounded-xl bg-[#1A3524] text-[#DFC89F] inline-flex items-center justify-center text-sm font-bold">01</span>
+                        <h2 class="font-display text-lg text-[#1A3524]">Pesan &amp; Simpan Kode</h2>
+                        <p class="text-xs text-[#5B6B60] leading-relaxed">Setiap pesanan produk otomatis mendapatkan kode unik seperti <span class="font-mono font-bold text-[#1A3524]">ORD-202612-001</span>.</p>
+                    </div>
+                    <div class="bg-white rounded-2xl sm:rounded-3xl border border-[#E0D8C8] p-4 sm:p-6 space-y-1.5">
+                        <span class="w-9 h-9 rounded-xl bg-[#1A3524] text-[#DFC89F] inline-flex items-center justify-center text-sm font-bold">02</span>
+                        <h2 class="font-display text-lg text-[#1A3524]">Pantau di Peta Asli</h2>
+                        <p class="text-xs text-[#5B6B60] leading-relaxed">Lihat titik gudang asal, jalur rute pengiriman, posisi terkini paket, hingga kota tujuan Anda.</p>
+                    </div>
+                    <div class="bg-white rounded-2xl sm:rounded-3xl border border-[#E0D8C8] p-4 sm:p-6 space-y-1.5">
+                        <span class="w-9 h-9 rounded-xl bg-[#1A3524] text-[#DFC89F] inline-flex items-center justify-center text-sm font-bold">03</span>
+                        <h2 class="font-display text-lg text-[#1A3524]">Ringan &amp; Cepat</h2>
+                        <p class="text-xs text-[#5B6B60] leading-relaxed">Peta interaktif hanya dimuat ketika kode ditemukan sehingga seluruh halaman website tetap cepat di HP.</p>
+                    </div>
+                </div>
+                    </div>
+    </section>
+    </main>
+
+    
+    <footer class="relative bg-[#1A3524] text-[#F7F5EE] pt-11 pb-24 lg:pt-16 lg:pb-10 overflow-hidden">
+        <div class="pointer-events-none absolute inset-x-0 top-0 h-5 sm:h-7 footer-fade-from-cream" aria-hidden="true"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-7 lg:gap-10 pb-8 lg:pb-12 border-b border-white/15">
+                <div class="lg:col-span-4 space-y-3 sm:space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img
+                            src="./images/brand/logo-pt.svg"
+                            alt="Logo PT Borneo Island"
+                            width="44"
+                            height="44"
+                            class="w-10 h-10 sm:w-11 sm:h-11 rounded-full ring-1 ring-[#DFC89F]/45 shadow-sm shrink-0"
+                        >
+                        <div>
+                            <h2 class="font-display text-lg sm:text-xl text-white">PT Borneo Island</h2>
+                            <p class="text-[10px] sm:text-[11px] uppercase tracking-[0.14em] text-[#DFC89F]">Natural Raw Materials</p>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-[#F7F5EE]/75 leading-relaxed max-w-sm">
+                        Pemasok bahan baku alami Indonesia: bubuk cangkang kerang, bonggol jagung kering, dan bubuk daun pisang kering Grade A.
+                    </p>
+                    <p class="hidden sm:block text-xs font-semibold tracking-wider uppercase text-[#DFC89F]">Alami · Lokal · Terpercaya</p>
+                </div>
+
+                
+                <div class="grid grid-cols-2 gap-6 lg:contents">
+                    <div class="lg:col-span-2 space-y-2.5 sm:space-y-3">
+                        <h3 class="font-sans text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-[#DFC89F]">Navigasi</h3>
+                        <ul class="space-y-2 text-xs sm:text-sm text-[#F7F5EE]/80">
+                            <li><a href="./index.html" class="hover:text-[#DFC89F] transition">Beranda</a></li>
+                            <li><a href="./index.html#profil-perusahaan" class="hover:text-[#DFC89F] transition">Profil Perusahaan</a></li>
+                            <li><a href="./index.html#tim-kami" class="hover:text-[#DFC89F] transition">Produsen &amp; Developer</a></li>
+                            <li><a href="./katalog.html" class="hover:text-[#DFC89F] transition">Produk</a></li>
+                            <li><a href="./lacak.html" class="hover:text-[#DFC89F] transition">Lacak Pesanan</a></li>
+                            <li><a href="./ulasan.html" class="hover:text-[#DFC89F] transition">Ulasan &amp; Rating</a></li>
+                            <li><a href="./kontak.html" class="hover:text-[#DFC89F] transition">Kontak</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="lg:col-span-3 space-y-2.5 sm:space-y-3">
+                        <h3 class="font-sans text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-[#DFC89F]">Produk Kami</h3>
+                        <ul class="space-y-2 text-xs sm:text-sm text-[#F7F5EE]/80">
+                                                            <li>
+                                    <a href="./produk-bubuk-cangkang-kerang.html" class="hover:text-[#DFC89F] transition inline-flex items-center gap-1.5 leading-snug">
+                                        <span>Bubuk Cangkang Kerang Alami</span>
+                                                                            </a>
+                                </li>
+                                                            <li>
+                                    <a href="./produk-bonggol-jagung-kering.html" class="hover:text-[#DFC89F] transition inline-flex items-center gap-1.5 leading-snug">
+                                        <span>Bonggol Jagung Kering Alami</span>
+                                                                            </a>
+                                </li>
+                                                            <li>
+                                    <a href="./produk-bubuk-daun-pisang-kering.html" class="hover:text-[#DFC89F] transition inline-flex items-center gap-1.5 leading-snug">
+                                        <span>Bubuk Daun Pisang Kering</span>
+                                                                            </a>
+                                </li>
+                                                    </ul>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-3 space-y-2.5 sm:space-y-3">
+                    <h3 class="font-sans text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-[#DFC89F]">Hubungi Tim Sales</h3>
+                    <div class="flex flex-wrap gap-2 sm:hidden">
+                        <a href="https://wa.me/6282353391312" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-white">
+                            <span>💬</span><span>+62 823-5339-1312</span>
+                        </a>
+                        <a href="mailto:sales@borneoisland.co.id" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs text-[#F7F5EE]/90">
+                            <span>✉️</span><span>Email</span>
+                        </a>
+                    </div>
+                    <ul class="space-y-2 sm:space-y-3 text-xs sm:text-sm text-[#F7F5EE]/80">
+                        <li class="flex items-start gap-2">
+                            <span class="text-[#DFC89F] mt-0.5">📍</span>
+                            <span>Jl. Pulau Sugara, Pulau Sugara, Kec. Alalak, Kab. Barito Kuala, Kalimantan Selatan 70126</span>
+                        </li>
+                        <li class="hidden sm:flex items-center gap-2.5">
+                            <span class="text-[#DFC89F]">💬</span>
+                            <a href="https://wa.me/6282353391312" target="_blank" rel="noopener" class="hover:text-[#DFC89F] font-semibold transition">
+                                +62 823-5339-1312
+                            </a>
+                        </li>
+                        <li class="hidden sm:flex items-center gap-2.5">
+                            <span class="text-[#DFC89F]">✉️</span>
+                            <a href="mailto:sales@borneoisland.co.id" class="hover:text-[#DFC89F] transition">sales@borneoisland.co.id</a>
+                        </li>
+                        <li class="text-[11px] sm:text-xs text-[#F7F5EE]/60">
+                            Jam layanan: Senin – Sabtu, 08.00 – 17.00 WITA
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-5 sm:pt-6 flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4 text-[11px] sm:text-xs text-[#F7F5EE]/60 text-center sm:text-left">
+                <p>&copy; 2026 PT Borneo Island.</p>
+                <div class="flex items-center gap-4 sm:gap-5">
+                    <span>Hingga 100 ton/bln</span>
+                    <a href="#admin-preview-only" class="text-[#F7F5EE]/70 hover:text-[#DFC89F] underline underline-offset-4 transition">Admin</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-[#F7F5EE]/95 backdrop-blur-md border-t border-[#E0D8C8] shadow-[0_-4px_20px_rgba(19,40,27,0.08)] mobile-bottom-nav" aria-label="Navigasi cepat mobile">
+        <div class="grid grid-cols-4 max-w-lg mx-auto px-2 pt-1.5">
+                        <a href="./index.html" data-mobile-nav-link data-nav-key="home" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-xl transition text-[#5B6B60] font-medium">
+                <span data-nav-icon class="w-8 h-6 rounded-full flex items-center justify-center transition-colors duration-200 ">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>
+                </span>
+                <span class="text-[10px]">Beranda</span>
+            </a>
+            <a href="./katalog.html" data-mobile-nav-link data-nav-key="catalog" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-xl transition text-[#1A3524] font-bold">
+                <span data-nav-icon class="w-8 h-6 rounded-full flex items-center justify-center transition-colors duration-200 bg-[#1A3524] text-[#DFC89F]">
+                    <svg class="w-4.5 h-4.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 8.5h14l-.9 10.2a2 2 0 0 1-2 1.8H7.9a2 2 0 0 1-2-1.8L5 8.5Z"/>
+                        <path d="M8.5 8.5V6.75a3.5 3.5 0 0 1 7 0V8.5"/>
+                        <path d="M14.8 11.7c-2.6.2-4.6 1.7-4.8 4.6 2.9-.2 4.6-2 4.8-4.6Z" fill="currentColor" fill-opacity="0.18"/>
+                        <path d="M9.6 17l2.5-2.5"/>
+                    </svg>
+                </span>
+                <span class="text-[10px]">Produk</span>
+            </a>
+            <a href="./ulasan.html" data-mobile-nav-link data-nav-key="reviews" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-xl transition text-[#5B6B60] font-medium">
+                <span data-nav-icon class="w-8 h-6 rounded-full flex items-center justify-center transition-colors duration-200 ">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8L6.6 19.6l1-6-4.3-4.2 6-.9L12 3Z"/></svg>
+                </span>
+                <span class="text-[10px]">Ulasan</span>
+            </a>
+            <a href="./kontak.html" data-mobile-nav-link data-nav-key="contact" class="flex flex-col items-center justify-center gap-0.5 py-1 rounded-xl transition text-[#5B6B60] font-medium">
+                <span data-nav-icon class="w-8 h-6 rounded-full flex items-center justify-center transition-colors duration-200 ">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </span>
+                <span class="text-[10px]">Kontak</span>
+            </a>
+        </div>
+    </nav>
+
+    
+            <div
+    id="aiChatWidget"
+    class="fixed bottom-[4.9rem] right-4 lg:bottom-6 lg:right-6 z-50 flex flex-col items-center"
+>
+    <a
+        href="./asisten-ai.html"
+        aria-label="Buka Chat AI"
+        class="ai-fab-float group relative inline-flex items-center justify-center sm:gap-2.5 w-13 h-13 sm:w-auto sm:h-12 sm:pl-2.5 sm:pr-4 rounded-full bg-gradient-to-br from-[#244A33] via-[#1A3524] to-[#102318] text-[#F7F5EE] border border-[#DFC89F]/45 shadow-[0_14px_30px_-6px_rgba(16,35,24,0.52)] hover:border-[#DFC89F]/80 hover:shadow-[0_18px_36px_-6px_rgba(16,35,24,0.62)] active:scale-95 transition-all duration-300"
+    >
+        
+        <span class="pointer-events-none absolute inset-[1px] rounded-full bg-gradient-to-b from-white/15 via-transparent to-transparent" aria-hidden="true"></span>
+
+        
+        <span class="absolute -top-0.5 -right-0.5 flex h-3 w-3" aria-hidden="true">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#DFC89F] opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-[#DFC89F] ring-2 ring-[#1A3524]"></span>
+        </span>
+
+        
+        <span class="relative flex items-center justify-center w-8 h-8 rounded-full sm:bg-[#DFC89F]/15 sm:border sm:border-[#DFC89F]/30 text-[#DFC89F] transition-transform duration-300 group-hover:scale-110">
+            <svg class="w-6 h-6 sm:w-5 sm:h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                
+                <path
+                    d="M12 3.25C7.17 3.25 3.25 6.86 3.25 11.32c0 1.62.52 3.13 1.41 4.4l-.93 3.7a.75.75 0 0 0 .93.9l3.82-1.08c1.09.42 2.28.65 3.52.65 4.83 0 8.75-3.61 8.75-8.07S16.83 3.25 12 3.25Z"
+                    fill="currentColor"
+                    fill-opacity="0.16"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                />
+                
+                <path
+                    d="M12 7.25l.98 2.52 2.52.98-2.52.98L12 14.25l-.98-2.52-2.52-.98 2.52-.98L12 7.25Z"
+                    fill="currentColor"
+                />
+                
+                <circle cx="16.1" cy="7.9" r="0.95" fill="currentColor" opacity="0.9" />
+            </svg>
+        </span>
+
+        
+        <span class="hidden sm:flex flex-col leading-none pr-0.5">
+            <span class="text-xs font-bold tracking-wide text-[#F7F5EE]">Chat AI</span>
+            <span class="text-[9.5px] font-medium text-[#DFC89F]/85 mt-0.5">Tanya Produk</span>
+        </span>
+    </a>
+
+    
+    <span class="ai-fab-shadow pointer-events-none mt-1.5 h-1.5 w-9 sm:w-20 rounded-full bg-[#13281B]/30 blur-[3px]" aria-hidden="true"></span>
+</div>
+    
+    
+    <div id="globalVideoModal" class="hidden fixed inset-0 z-[70] bg-[#0B1710]/85 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="globalVideoTitle">
+        <div class="w-full max-w-4xl max-h-[92dvh] flex flex-col bg-[#F7F5EE] rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden border border-[#E0D8C8]">
+            <div class="flex items-start justify-between gap-3 px-4 sm:px-7 py-3.5 sm:py-4 border-b border-[#E0D8C8] shrink-0">
+                <div class="min-w-0">
+                    <span id="globalVideoBadge" class="inline-block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#9A7120] mb-0.5">Tutorial Pemakaian</span>
+                    <h3 id="globalVideoTitle" class="font-display text-base sm:text-xl text-[#1A3524] leading-snug">Video Panduan</h3>
+                </div>
+                <button type="button" data-video-close aria-label="Tutup video" class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#ECE5D8] hover:bg-[#1A3524] hover:text-white text-[#1A3524] flex items-center justify-center transition shrink-0">
+                    <svg class="w-4.5 h-4.5 sm:w-5 sm:h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div class="p-3.5 sm:p-6 space-y-3 sm:space-y-4 overflow-y-auto">
+                <div id="globalVideoContainer" class="aspect-video w-full rounded-xl overflow-hidden bg-[#13281B]"></div>
+                <p id="globalVideoDesc" class="text-xs sm:text-sm text-[#5B6B60] leading-relaxed"></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="sitePageScripts">
+            </div>
+</body>
+</html>
+
